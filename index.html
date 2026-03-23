@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Influencer Marketplace</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+}
+header {
+    background: #1e293b;
+    padding: 20px;
+    text-align: center;
+}
+section {
+    padding: 20px;
+}
+form {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: none;
+}
+button {
+    padding: 10px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.qr {
+    text-align: center;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Influencer Marketplace</h1>
+<p>Connecting Brands with Creators</p>
+</header>
+
+<section>
+
+<h2>🏢 Brand Registration</h2>
+<form>
+<input placeholder="Company Name" required>
+<input placeholder="Market Value (₹)" required>
+<input placeholder="Campaign Budget (₹)" required>
+<input placeholder="Payment Amount (₹)" required>
+<label>Upload Payment Screenshot:</label>
+<input type="file">
+<button type="submit">Submit Campaign</button>
+</form>
+
+<h2>👤 Influencer Registration</h2>
+<form>
+<input placeholder="Your Name" required>
+<input placeholder="Followers Count" required>
+<select>
+<option>Instagram</option>
+<option>YouTube</option>
+</select>
+<label>
+<input type="checkbox"> I agree to pay 20% commission
+</label>
+<button type="submit">Join Platform</button>
+</form>
+
+<div class="qr">
+<h3>💳 Pay via UPI</h3>
+<p>UPI ID: 7417792831@fam</p>
+<p>Upload payment screenshot after payment</p>
+</div>
+
+</section>
+
+</body>
+</html>
